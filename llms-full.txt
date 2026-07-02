@@ -1,0 +1,39 @@
+# Sondajespt — Viña del Mar
+
+> Geotechnical engineering services in Viña del Mar, Chile.
+
+## Services
+- [Anclajes](https://vina-del-mar.sondajespt.com/anclajes/)
+- [Calicatas Exploratorias](https://vina-del-mar.sondajespt.com/calicatas-exploratorias/)
+- [Cimentaciones](https://vina-del-mar.sondajespt.com/cimentaciones/)
+- [Cimentaciones Superficiales](https://vina-del-mar.sondajespt.com/cimentaciones-superficiales/)
+- [Densidad Cono Arena](https://vina-del-mar.sondajespt.com/densidad-cono-arena/)
+- [Ensayo Cpt](https://vina-del-mar.sondajespt.com/ensayo-cpt/)
+- [Estabilidad Taludes](https://vina-del-mar.sondajespt.com/estabilidad-taludes/)
+- [Excavaciones Profundas](https://vina-del-mar.sondajespt.com/excavaciones-profundas/)
+- [Excavaciones Subterraneo](https://vina-del-mar.sondajespt.com/excavaciones-subterraneo/)
+- [Exploracion](https://vina-del-mar.sondajespt.com/exploracion/)
+- [Geofisica](https://vina-del-mar.sondajespt.com/geofisica/)
+- [Geotecnia Vial](https://vina-del-mar.sondajespt.com/geotecnia-vial/)
+- [Granulometria](https://vina-del-mar.sondajespt.com/granulometria/)
+- [Grouting](https://vina-del-mar.sondajespt.com/grouting/)
+- [Laboratorio In Situ](https://vina-del-mar.sondajespt.com/laboratorio-in-situ/)
+- [Laboratorio Lab](https://vina-del-mar.sondajespt.com/laboratorio-lab/)
+- [Limites Atterberg](https://vina-del-mar.sondajespt.com/limites-atterberg/)
+- [Losa De Cimentacion](https://vina-del-mar.sondajespt.com/losa-de-cimentacion/)
+- [Mejoramiento](https://vina-del-mar.sondajespt.com/mejoramiento/)
+- [Monitoreo Excavaciones](https://vina-del-mar.sondajespt.com/monitoreo-excavaciones/)
+- [Pilotes](https://vina-del-mar.sondajespt.com/pilotes/)
+- [Placa De Carga](https://vina-del-mar.sondajespt.com/placa-de-carga/)
+- [Sondaje Spt](https://vina-del-mar.sondajespt.com/sondaje-spt/)
+- [Taludes](https://vina-del-mar.sondajespt.com/taludes/)
+- [Tomografia Sismica](https://vina-del-mar.sondajespt.com/tomografia-sismica/)
+- [Tuneles Suelo Blando](https://vina-del-mar.sondajespt.com/tuneles-suelo-blando/)
+- [Vibrocompactacion](https://vina-del-mar.sondajespt.com/vibrocompactacion/)
+
+## Contact
+- Website: https://vina-del-mar.sondajespt.com/
+
+## About
+This site provides geotechnical engineering services in Viña del Mar, Chile.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
